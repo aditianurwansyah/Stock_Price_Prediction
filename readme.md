@@ -1,4 +1,4 @@
-# 📈 Stock Price Prediction using Machine Learning in Python
+# Stock Price Prediction using Machine Learning in Python
 
 **Prediksi Arah Harga Saham Tesla menggunakan Machine Learning | 機械学習によるテスラ株価の騰落予測**
 
